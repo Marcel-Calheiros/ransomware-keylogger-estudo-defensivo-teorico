@@ -55,11 +55,11 @@ O perigo do keylogger é que ele pode capturar senhas, e-mails, dados bancários
 
 Durante os estudos, ficou claro que o exemplo feito em Python, apesar de didático, **não seria viável para o usuário comum e nem para empresas**. Os motivos são:
 
-### 5.1. Dependência do Python no ( Windows )
+### 5.1. Dependência do Python no Windows.
 
 O exemplo foi feito em Python e testado em ambiente onde o Python já estava instalado.
 
-O usuário comum no ( Windows ) **não tem Python instalado**. Sem o Python, o script simplesmente não roda.
+O usuário comum no Windows  **não tem Python instalado**. Sem o Python, o script simplesmente não roda.
 
 Em um ataque real, o invasor não pode depender que a vítima já tenha Python, bibliotecas e dependências instaladas. Por isso, malwares reais normalmente são compilados e empacotados de outra forma.
 
